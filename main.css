@@ -1,0 +1,54 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #153e5c;
+}
+
+h1,
+h2 {
+    text-align: center;
+    color: #cdd4ca;
+}
+
+.center {
+    text-align: center;
+}
+
+.right {
+    text-align: right;
+}
+
+.left {
+    text-align: left;
+}
+
+.justify {
+    text-align: justify;
+}
+
+a{
+    color: #cdd4ca;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #f2be54;
+}
+
+li{
+    list-style: none;
+    display: inline-block;
+}
+
+p{
+    font-size: 150%;
+    color: white;
+}
+
+.header {
+    background-color: #6e6b6b4e;
+    width: 900px;
+    height: 100px;
+    text-align: center;
+    padding-top: 30px;
+    margin: 10px auto;
+}
